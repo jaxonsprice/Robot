@@ -1,0 +1,17 @@
+{
+  "name": "robot",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "sketch.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "devStart": "nodemon sketch.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "jsdoc": "^4.0.5"
+  }
+}
